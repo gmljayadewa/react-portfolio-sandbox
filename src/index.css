@@ -1,0 +1,299 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins" , sans-serif;
+}
+
+
+a{
+    text-decoration:none;
+}
+
+
+/* Enable smooth scrolling for nav links */
+html {
+    scroll-behavior: smooth;
+}
+
+
+.hero{
+    width:100%;
+    min-height:100vh;
+    height: auto;      /* Content eka anuwa background eka digata yanna meka danna */
+    padding-bottom: 50px;
+    background: url(/img/bg.png);
+    background-size:cover;
+    background-position:center;
+    position:relative; /* Added to keep absolute content constrained */
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 100px; /* Matches your navbar padding */
+    height: 80vh; /* Takes up the rest of the hero height */
+}
+
+
+nav{
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+    padding: 30px 100px;
+}
+
+.logo{
+    max-height: 60px;
+}
+
+nav ul li{
+    list-style:none;
+    display:inline-block;
+    padding: 10px 20px;
+}
+
+nav ul li a{
+    color:#ffffff;
+    position:relative;
+    padding: 5px 0;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#ffffff;
+}
+
+nav ul li a:after{
+    content:"";
+    position:absolute;
+    left:0;
+    width:0;
+    height:2px;
+    background:#ffffff;
+    transition:0.3s;
+    bottom:0%;
+}
+
+nav ul li a:hover:after{
+    width:100%;
+}
+
+.btn{
+    color:#edeef1 ;
+    font-size:16px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    padding:16px 40px;
+    border-radius: 500px;
+    display:inline-block;
+    font-weight:500;
+    transition:all 0.4s ease in out;
+    background-size: 152% 100%;
+    background:#444d70;
+    border: 2px solid #0b1147;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:transparent;
+    
+    color:#8585b4;
+}
+
+.content{
+    flex: 1.5; /* Tells the text to take up half the space */
+    max-width: 100%;
+}
+
+.content .title{
+    color:#fcf9f9;
+    font-size:15px;
+    text-transform:uppercase;
+    letter-spacing: 4px;
+    display:inline-block;
+    margin-bottom:20px;
+    background:linear-gradient(
+        120deg,
+        #fefeff 22.69%,
+        #c3c0ce 50.19%,
+        #929499 69.69%
+    );
+    
+    /* Clip the background to the text (Prefixed and Standard) */
+    -webkit-background-clip: text;
+    background-clip: text;
+    /* Make the actual text transparent so the background shows through */
+    -webkit-text-fill-color:transparent;
+
+}
+
+.content h1{
+ color:#e0d4d4;
+ font-size: 65px;
+ font-weight: 900;
+ line-height:1.2; /* Fixed from 900px */
+ text-transform:inherit;
+ width:100%;
+ white-space:nowrap;
+ }
+
+
+ .content h1 span{
+    color:#ffffff;
+    
+ }
+
+ .content p{
+    width: 100%;
+    color: #ffffff;
+    margin-top: 25px;
+    margin-bottom:30px;
+    line-height:1.6;
+    text-align: justify;
+
+ }
+
+ 
+/* Ensure the image container sits correctly */
+.app-container {
+    display: flex;
+    justify-content: flex-end;
+    flex: 1;
+}
+
+/* The circular frame effect for your profile picture */
+.framed-profile {
+    width: 350px; 
+    height: 350px;
+    border-radius: 50%; 
+    object-fit: cover; 
+    outline: 4px solid #ffffff; 
+    outline-offset: 15px;       
+}
+
+ /* --- NEW SECTIONS STYLING --- */
+
+ section{
+    padding: 100px 0;
+ }
+
+ .section-title h2{
+    font-size: 40px;
+    color:#1c2c62;
+    margin-bottom:40px;
+    text-align:center;
+ }
+
+ .section-title h2 span{
+    color:#3d5269;
+
+ }
+
+ /* About */
+
+ .about{
+    background:#f9f9f9;
+    text-align:center;
+ }
+
+ .about p{
+    color:#444;
+    line-height:1.8;
+    max-width:800px;
+    margin: 0 auto;
+    font-size: 18px;
+
+ }
+
+ /* Services */
+
+ .services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+ }
+
+ .services-card{
+    background:#3d5269;
+    padding:40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0,05);
+    transition:transform 0.3s ease;
+
+ }
+
+ .services-card:hover{
+    transform:translate(-10px);
+    background: #0f1f49;
+    color: #f7f7f8;
+ }
+
+ .services-card h3 {
+    color: #dad6d6;
+    margin-bottom: 15px;
+}
+
+.services-card p {
+    color: #b6afaf;
+    line-height: 1.6;
+}
+
+/* Portfolio */
+.portfolio{
+    background:#f9f9f9;
+}
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.portfolio-item{
+    background:#3d5269;
+    height:250px;
+    border-radius: 10px;
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content:center;
+    transition:transform 0.3s ease;
+    cursor: pointer;
+}
+.portfolio-item:hover {
+    transform: scale(1.03);
+    background: #0f1f49;
+    color: #fff;
+}
+
+.portfolio-item h3 {
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    background: #dddce4;
+}
+
+.contact p {
+    margin-bottom: 30px;
+    color:  #1C2A68;
+}
+
+/* Footer */
+footer {
+    background: #0f1f49;
+    color: #f0eff3;
+    text-align: center;
+    padding: 20px 0;
+}
+
