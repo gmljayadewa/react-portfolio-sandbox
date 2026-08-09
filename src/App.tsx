@@ -22,7 +22,7 @@ function App() {
         
         {/* Navigation Bar */}
         <nav>
-          <img src="/img/logo.png" className="logo" alt="Logo" />
+          <img src={`${import.meta.env.BASE_URL}img/logo.png`} className="logo" alt="Logo" />
           <ul>
             <li><a href="#">Home</a></li>
             <li><a href="#about">About</a></li>
